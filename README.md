@@ -64,41 +64,6 @@ Arduino G-code Parser
 
 ---
 
-## 🚀 Getting Started
-
-### Prerequisites
-
-```bash
-pip install opencv-python numpy pyserial
-```
-
-Arduino IDE with `AccelStepper` and `Servo` libraries.
-
-### Run
-
-1. Upload `firmware/plotter_firmware.ino` to your Arduino
-2. Connect via USB and note the serial port
-3. Place paper in the drawing area
-4. Run:
-
-```bash
-python image_to_gcode.py --image your_image.png --port COM3
-```
-
----
-
-## 📁 Project Structure
-
-```
-cnc-pen-plotter/
-├── image_to_gcode.py        # Python image processing + G-code generator
-├── firmware/
-│   └── plotter_firmware.ino # Arduino G-code parser + motor control
-├── models/                  # 3D-printable STL files for frame
-└── README.md
-```
-
----
 
 ## 🗺️ Roadmap
 
@@ -110,17 +75,6 @@ cnc-pen-plotter/
 
 ---
 
-## 📸 Demo
-
-> *(Add a photo or video of a completed drawing here)*
-
----
-
-## 📄 License
-
-MIT — free to use, modify, and build on.
-
----
 
 <div align="center">
 <sub>Built in Ghana 🇬🇭 by <a href="https://github.com/caleb2309">Caleb Druye</a></sub>
